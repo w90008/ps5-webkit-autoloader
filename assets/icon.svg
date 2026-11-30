@@ -1,1 +1,248 @@
-<?xml version="1.0" encoding="UTF-8"?><svg id="Warstwa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1024 1024"><defs><style>.cls-1{fill:#83bcf1;}.cls-2{fill:url(#Gradient_bez_nazwy_1076-2);}.cls-3{fill:url(#Gradient_bez_nazwy_1057);}.cls-4{fill:url(#Gradient_bez_nazwy_1076);}.cls-5{fill:url(#Gradient_bez_nazwy_23);}.cls-6{fill:url(#Gradient_bez_nazwy_842);}</style><radialGradient id="Gradient_bez_nazwy_1057" cx=".47" cy="1023.63" fx=".47" fy="1023.63" r=".6" gradientTransform="translate(43.55 1024967.46) scale(1000.9 -1000.9)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#28a6f2"/><stop offset=".5" stop-color="#1865b8"/><stop offset=".9" stop-color="#3146a9"/><stop offset="1" stop-color="#081a4a"/></radialGradient><linearGradient id="Gradient_bez_nazwy_1076" x1="512" y1="336.84" x2="512" y2="122.55" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#83bcf1"/><stop offset="1" stop-color="#6c9bc7" stop-opacity=".3"/></linearGradient><linearGradient id="Gradient_bez_nazwy_1076-2" y1="901.45" y2="687.16" xlink:href="#Gradient_bez_nazwy_1076"/><linearGradient id="Gradient_bez_nazwy_842" x1="800.15" y1="223.85" x2="223.85" y2="800.15" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7df966"/><stop offset="1" stop-color="#57c2ff"/></linearGradient><linearGradient id="Gradient_bez_nazwy_23" x1="512" y1="640.32" x2="512" y2="383.68" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7df966"/><stop offset="1" stop-color="#79f062" stop-opacity=".3"/></linearGradient></defs><circle class="cls-3" cx="512" cy="512" r="500.45"/><path class="cls-1" d="M512,1024c-69.11,0-136.17-13.54-199.3-40.24-60.97-25.79-115.72-62.7-162.74-109.72-47.02-47.02-83.93-101.77-109.72-162.74C13.54,648.17,0,581.11,0,512s13.54-136.17,40.24-199.3c25.79-60.97,62.7-115.72,109.72-162.74,47.02-47.02,101.77-83.93,162.74-109.72C375.83,13.54,442.89,0,512,0s136.17,13.54,199.3,40.24c60.97,25.79,115.72,62.7,162.74,109.72,47.02,47.02,83.93,101.77,109.72,162.74,26.7,63.13,40.24,130.18,40.24,199.3s-13.54,136.17-40.24,199.3c-25.79,60.97-62.7,115.72-109.72,162.74s-101.77,83.93-162.74,109.72c-63.13,26.7-130.18,40.24-199.3,40.24ZM512,23.1c-66.01,0-130.03,12.92-190.3,38.42-58.22,24.62-110.5,59.88-155.41,104.78-44.9,44.9-80.16,97.19-104.78,155.41-25.49,60.27-38.42,124.29-38.42,190.3s12.92,130.03,38.42,190.3c24.62,58.22,59.88,110.5,104.78,155.41,44.9,44.9,97.19,80.16,155.41,104.78,60.27,25.49,124.29,38.42,190.3,38.42s130.03-12.92,190.3-38.42c58.22-24.62,110.5-59.88,155.41-104.78,44.9-44.9,80.16-97.19,104.78-155.41,25.49-60.27,38.42-124.29,38.42-190.3s-12.92-130.03-38.42-190.3c-24.62-58.22-59.88-110.5-104.78-155.41-44.9-44.9-97.19-80.16-155.41-104.78-60.27-25.49-124.29-38.42-190.3-38.42Z"/><path class="cls-4" d="M512,336.84c-110.41,0-214.32-10.24-292.58-28.82-38.58-9.16-69.03-19.92-90.49-31.97-24.67-13.85-37.18-29.45-37.18-46.35s12.51-32.5,37.18-46.35c21.46-12.05,51.91-22.81,90.49-31.97,78.26-18.59,182.17-28.82,292.58-28.82s214.32,10.24,292.58,28.82c38.58,9.16,69.03,19.92,90.49,31.97,24.67,13.85,37.18,29.45,37.18,46.35s-12.51,32.5-37.18,46.35c-21.46,12.05-51.91,22.81-90.49,31.97-78.26,18.59-182.17,28.82-292.58,28.82ZM512,141.79c-108.96,0-211.28,10.05-288.13,28.3-83.22,19.76-112.87,43.74-112.87,59.6s29.65,39.83,112.87,59.6c76.85,18.25,179.18,28.3,288.13,28.3s211.28-10.05,288.13-28.3c83.22-19.76,112.87-43.74,112.87-59.6s-29.65-39.83-112.87-59.6c-76.85-18.25-179.18-28.3-288.13-28.3Z"/><path class="cls-2" d="M512,901.45c-110.41,0-214.32-10.24-292.58-28.82-38.58-9.16-69.03-19.92-90.49-31.97-24.67-13.85-37.18-29.45-37.18-46.35s12.51-32.5,37.18-46.35c21.46-12.05,51.91-22.81,90.49-31.97,78.26-18.59,182.17-28.82,292.58-28.82s214.32,10.24,292.58,28.82c38.58,9.16,69.03,19.92,90.49,31.97,24.67,13.85,37.18,29.45,37.18,46.35s-12.51,32.5-37.18,46.35c-21.46,12.05-51.91,22.81-90.49,31.97-78.26,18.59-182.17,28.82-292.58,28.82ZM512,706.41c-108.96,0-211.28,10.05-288.13,28.3-83.22,19.76-112.87,43.75-112.87,59.6s29.65,39.83,112.87,59.6c76.85,18.25,179.18,28.3,288.13,28.3s211.28-10.05,288.13-28.3c83.22-19.76,112.87-43.75,112.87-59.6s-29.65-39.83-112.87-59.6c-76.85-18.25-179.18-28.3-288.13-28.3Z"/><path class="cls-6" d="M512,1022.08c-72.34,0-139.83-53.91-190.04-151.81-49.16-95.86-76.23-223.09-76.23-358.26s27.07-262.41,76.23-358.26C372.17,55.84,439.66,1.92,512,1.92s139.83,53.91,190.04,151.81c49.16,95.86,76.23,223.09,76.23,358.26s-27.07,262.41-76.23,358.26c-50.2,97.9-117.69,151.81-190.04,151.81ZM512,21.17c-32.35,0-63.9,12.49-93.77,37.13-29.54,24.37-56.17,59.43-79.14,104.22-47.79,93.19-74.11,217.3-74.11,349.48s26.32,256.29,74.11,349.48c22.97,44.79,49.59,79.85,79.14,104.22,29.87,24.64,61.42,37.13,93.77,37.13s63.9-12.49,93.77-37.13c29.54-24.37,56.17-59.43,79.14-104.22,47.79-93.19,74.11-217.3,74.11-349.48s-26.32-256.29-74.11-349.48c-22.97-44.79-49.59-79.85-79.14-104.22-29.87-24.64-61.42-37.13-93.77-37.13Z"/><path class="cls-5" d="M868.23,418.53c-95.27-22.47-221.78-34.85-356.23-34.85s-260.96,12.38-356.23,34.85C85.29,435.16,1.28,464.87,1.28,512s84.01,76.84,154.49,93.47c95.27,22.47,221.78,34.85,356.23,34.85s260.96-12.38,356.23-34.85c70.48-16.62,154.49-46.34,154.49-93.47s-84.01-76.84-154.49-93.47ZM512,619.79c-132.91,0-257.74-12.18-351.52-34.3-45.04-10.62-80.23-22.9-104.61-36.5-15.54-8.67-34.06-22.12-34.06-36.99s18.52-28.32,34.06-36.99c24.38-13.6,59.57-25.88,104.61-36.5,93.77-22.12,218.61-34.3,351.52-34.3s257.74,12.18,351.52,34.3c45.04,10.62,80.23,22.9,104.61,36.5,15.54,8.67,34.06,22.12,34.06,36.99s-18.52,28.32-34.06,36.99c-24.38,13.6-59.57,25.87-104.61,36.5-93.77,22.12-218.61,34.3-351.52,34.3Z"/></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Warstwa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1024 1024">
+  <defs>
+    <style>
+      .bg-base { fill: url(#bgRadial); }
+      .bg-glow-1 { fill: url(#glowPurple); opacity: 0.6; }
+      .bg-glow-2 { fill: url(#glowCyan); opacity: 0.5; }
+      .bg-glow-3 { fill: url(#glowPink); opacity: 0.4; }
+      .star { fill: #ffffff; opacity: 0.8; }
+      .ring-1 { fill: none; stroke: url(#ringGrad1); stroke-width: 16; filter: url(#glowStrong); }
+      .ring-2 { fill: none; stroke: url(#ringGrad2); stroke-width: 8; opacity: 0.95; }
+      .ring-3 { fill: none; stroke: url(#ringGrad3); stroke-width: 4; opacity: 0.8; }
+      .ring-4 { fill: none; stroke: #ffffff; stroke-width: 1.5; opacity: 0.4; }
+      .shine { fill: url(#shineGrad); opacity: 0.3; }
+      .crown { fill: url(#crownGrad); filter: url(#glowSoft); }
+      .crown-jewel { fill: #ffffff; filter: url(#glowStrong); }
+      .name-text { fill: #ffffff; font-family: 'Segoe UI', Tahoma, sans-serif; font-weight: 900; text-anchor: middle; filter: url(#textShadow); }
+      .name-glow-1 { fill: #00e5ff; font-family: 'Segoe UI', Tahoma, sans-serif; font-weight: 900; text-anchor: middle; opacity: 0.5; filter: url(#glowStrong); }
+      .name-glow-2 { fill: #e040fb; font-family: 'Segoe UI', Tahoma, sans-serif; font-weight: 900; text-anchor: middle; opacity: 0.3; filter: url(#glowStrong); }
+      .sub-text { fill: url(#subGrad); font-family: 'Segoe UI', Tahoma, sans-serif; font-weight: 900; text-anchor: middle; filter: url(#textShadow); }
+      .phone-shape { fill: url(#phoneGrad); stroke: url(#phoneStroke); stroke-width: 5; filter: url(#glowSoft); }
+      .phone-icon-bg { fill: url(#phoneIconGrad); filter: url(#glowStrong); }
+      .phone-text { fill: #ffffff; font-family: 'Arial Black', sans-serif; font-weight: 900; text-anchor: middle; filter: url(#textShadow); }
+      .service-card { fill: url(#cardGrad); stroke: url(#cardStroke); stroke-width: 2.5; opacity: 0.95; filter: url(#softShadow); }
+      .service-icon { fill: none; stroke: #ffffff; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+      .service-icon-fill { fill: #00e5ff; }
+      .service-label { fill: #ffffff; font-family: 'Segoe UI', Tahoma, sans-serif; font-weight: 700; text-anchor: middle; font-size: 24px; }
+      .bottom-symbol { fill: none; stroke: url(#bottomGrad); stroke-width: 4.5; stroke-linejoin: round; filter: url(#glowSoft); }
+    </style>
+
+    <!-- خلفية زاهية متعددة الطبقات -->
+    <radialGradient id="bgRadial" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#1a0a3e"/>
+      <stop offset="30%" stop-color="#0d1b4c"/>
+      <stop offset="60%" stop-color="#061538"/>
+      <stop offset="100%" stop-color="#020814"/>
+    </radialGradient>
+
+    <radialGradient id="glowPurple" cx="30%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#e040fb" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#e040fb" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowCyan" cx="70%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowPink" cx="50%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#ff4081" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#ff4081" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- إطارات بألوان زاهية -->
+    <linearGradient id="ringGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="33%" stop-color="#e040fb"/>
+      <stop offset="66%" stop-color="#ff4081"/>
+      <stop offset="100%" stop-color="#00e5ff"/>
+    </linearGradient>
+
+    <linearGradient id="ringGrad2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e040fb"/>
+      <stop offset="50%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#ff4081"/>
+    </linearGradient>
+
+    <linearGradient id="ringGrad3" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff4081"/>
+      <stop offset="50%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#e040fb"/>
+    </linearGradient>
+
+    <linearGradient id="shineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <linearGradient id="crownGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="50%" stop-color="#e040fb"/>
+      <stop offset="100%" stop-color="#ff4081"/>
+    </linearGradient>
+
+    <linearGradient id="subGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="50%" stop-color="#e040fb"/>
+      <stop offset="100%" stop-color="#00e5ff"/>
+    </linearGradient>
+
+    <linearGradient id="phoneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a2554"/>
+      <stop offset="100%" stop-color="#1a0a3e"/>
+    </linearGradient>
+
+    <linearGradient id="phoneStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="50%" stop-color="#e040fb"/>
+      <stop offset="100%" stop-color="#ff4081"/>
+    </linearGradient>
+
+    <linearGradient id="phoneIconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#e040fb"/>
+    </linearGradient>
+
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a0a3e" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#061538" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <linearGradient id="cardStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#e040fb"/>
+    </linearGradient>
+
+    <linearGradient id="bottomGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="50%" stop-color="#e040fb"/>
+      <stop offset="100%" stop-color="#ff4081"/>
+    </linearGradient>
+
+    <!-- فلاتر -->
+    <filter id="glowStrong" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="glowSoft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.7"/>
+    </filter>
+
+    <filter id="textShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.9"/>
+    </filter>
+  </defs>
+
+  <!-- الخلفية -->
+  <circle class="bg-base" cx="512" cy="512" r="495"/>
+  <circle class="bg-glow-1" cx="350" cy="350" r="350"/>
+  <circle class="bg-glow-2" cx="700" cy="450" r="350"/>
+  <circle class="bg-glow-3" cx="512" cy="750" r="350"/>
+
+  <!-- نجوم متلألئة -->
+  <circle class="star" cx="180" cy="180" r="2"/>
+  <circle class="star" cx="850" cy="220" r="2.5"/>
+  <circle class="star" cx="200" cy="800" r="2"/>
+  <circle class="star" cx="820" cy="780" r="2.5"/>
+  <circle class="star" cx="300" cy="120" r="1.5"/>
+  <circle class="star" cx="720" cy="150" r="1.5"/>
+  <circle class="star" cx="150" cy="500" r="1.5"/>
+  <circle class="star" cx="880" cy="550" r="1.5"/>
+
+  <!-- الإطارات المتوهجة الزاهية -->
+  <circle class="ring-1" cx="512" cy="512" r="490"/>
+  <circle class="ring-2" cx="512" cy="512" r="470"/>
+  <circle class="ring-3" cx="512" cy="512" r="452"/>
+  <circle class="ring-4" cx="512" cy="512" r="438"/>
+
+  <!-- انعكاس ضوئي زجاجي -->
+  <path class="shine" d="M 512 22 A 490 490 0 0 1 902 292 A 490 490 0 0 0 512 60 A 490 490 0 0 0 122 292 A 490 490 0 0 1 512 22 Z"/>
+
+  <!-- التاج -->
+  <g transform="translate(512, 245)">
+    <path class="crown" d="M-65,28 L-48,0 L-24,20 L0,-20 L24,20 L48,0 L65,28 L65,46 L-65,46 Z"/>
+    <circle class="crown-jewel" cx="-48" cy="-12" r="6"/>
+    <circle class="crown-jewel" cx="0" cy="-32" r="7"/>
+    <circle class="crown-jewel" cx="48" cy="-12" r="6"/>
+  </g>
+
+  <!-- الاسم الرئيسي -->
+  <text x="512" y="400" class="name-glow-2" font-size="102">محمد خالد</text>
+  <text x="512" y="400" class="name-glow-1" font-size="100">محمد خالد</text>
+  <text x="512" y="400" class="name-text" font-size="100">محمد خالد</text>
+
+  <!-- فاصل زخرفي -->
+  <line x1="320" y1="440" x2="704" y2="440" stroke="url(#ringGrad1)" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="512" cy="440" r="8" fill="#00e5ff" filter="url(#glowStrong)"/>
+  <circle cx="512" cy="440" r="4" fill="#ffffff"/>
+
+  <!-- النص الفرعي -->
+  <text x="512" y="535" class="sub-text" font-size="82">للشروحات</text>
+
+  <!-- رقم الهاتف -->
+  <g transform="translate(512, 650)">
+    <path class="phone-shape" d="M-280,-52 L240,-52 L280,0 L240,52 L-280,52 L-320,0 Z"/>
+    <circle class="phone-icon-bg" cx="-240" cy="0" r="34"/>
+    <path d="M-253,-13 C-260,-6 -260,6 -253,13 C-246,20 -232,20 -226,13 L-232,7 C-236,10 -242,10 -246,7 C-249,4 -249,-4 -246,-7 Z" fill="#ffffff"/>
+    <rect x="-254" y="-8" width="7" height="16" rx="3" fill="#ffffff"/>
+    <text x="30" y="22" class="phone-text" font-size="64">07714434273</text>
+  </g>
+
+  <!-- بطاقات الخدمات الزجاجية -->
+  <g transform="translate(512, 800)">
+    <!-- شروحات -->
+    <g transform="translate(-285, 0)">
+      <rect class="service-card" x="-58" y="-58" width="116" height="116" rx="22"/>
+      <path class="service-icon" d="M-26,-24 L26,-24 L14,-4 L-14,-4 Z"/>
+      <path class="service-icon" d="M-26,-24 L-26,24 L26,24 L26,-24"/>
+      <path class="service-icon-fill" d="M-18,12 L18,12 L18,18 L-18,18 Z"/>
+      <text class="service-label" y="86">شروحات</text>
+    </g>
+    <!-- تهكير -->
+    <g transform="translate(-95, 0)">
+      <rect class="service-card" x="-58" y="-58" width="116" height="116" rx="22"/>
+      <path class="service-icon" d="M-24,-30 L24,-30 L24,20 L-24,20 Z"/>
+      <path class="service-icon" d="M-10,-10 L10,-10 L10,10 L-10,10 Z"/>
+      <circle class="service-icon-fill" cx="0" cy="0" r="5"/>
+      <text class="service-label" y="86">تهكير</text>
+    </g>
+    <!-- صيانة -->
+    <g transform="translate(95, 0)">
+      <rect class="service-card" x="-58" y="-58" width="116" height="116" rx="22"/>
+      <circle class="service-icon" cx="0" cy="-12" r="20"/>
+      <path class="service-icon" d="M-16,-28 L-28,-40 M16,-28 L28,-40"/>
+      <path class="service-icon" d="M-12,-12 L12,-12"/>
+      <text class="service-label" y="86">صيانة</text>
+    </g>
+    <!-- تنزيل ألعاب -->
+    <g transform="translate(285, 0)">
+      <rect class="service-card" x="-58" y="-58" width="116" height="116" rx="22"/>
+      <path class="service-icon" d="M0,-32 L0,10 M-18,-6 L0,10 L18,-6"/>
+      <path class="service-icon" d="M-26,22 L26,22"/>
+      <path class="service-icon" d="M-26,22 L-26,34 L26,34 L26,22"/>
+      <text class="service-label" y="86">تنزيل ألعاب</text>
+    </g>
+  </g>
+
+  <!-- رموز سفلية زاهية -->
+  <g transform="translate(512, 940)">
+    <path class="bottom-symbol" d="M-85,-17 L-58,-17 L-72,19 Z"/>
+    <circle class="bottom-symbol" cx="0" cy="0" r="18"/>
+    <path class="bottom-symbol" d="M48,-17 L72,-17 M60,-17 L60,19 M48,19 L72,19"/>
+    <rect class="bottom-symbol" x="95" y="-17" width="36" height="36"/>
+  </g>
+</svg>
